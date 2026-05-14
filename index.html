@@ -1,0 +1,98 @@
+<html>
+<head>
+  <title>Interactive Pricing Table</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+      background-color: #f9f9f9;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .pricing-table {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .pricing-plan {
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+      margin: 20px;
+      width: calc(33.33% - 20px);
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .pricing-plan h2 {
+      font-size: 24px;
+      margin-top: 0;
+    }
+    .pricing-plan ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .pricing-plan li {
+      margin-bottom: 10px;
+    }
+    .pricing-plan .price {
+      font-size: 36px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .pricing-plan .btn {
+      background-color: #4CAF50;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .pricing-plan .btn:hover {
+      background-color: #3e8e41;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Interactive Pricing Table</h1>
+    <div class="pricing-table">
+      <div class="pricing-plan">
+        <h2>Basic</h2>
+        <p class="price">$9.99</p>
+        <ul>
+          <li>1 user</li>
+          <li>1 GB storage</li>
+          <li>10 emails</li>
+        </ul>
+        <button class="btn">Sign up</button>
+      </div>
+      <div class="pricing-plan">
+        <h2>Premium</h2>
+        <p class="price">$19.99</p>
+        <ul>
+          <li>5 users</li>
+          <li>5 GB storage</li>
+          <li>50 emails</li>
+        </ul>
+        <button class="btn">Sign up</button>
+      </div>
+      <div class="pricing-plan">
+        <h2>Enterprise</h2>
+        <p class="price">$49.99</p>
+        <ul>
+          <li>20 users</li>
+          <li>20 GB storage</li>
+          <li>200 emails</li>
+        </ul>
+        <button class="btn">Sign up</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
